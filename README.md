@@ -1,4 +1,4 @@
-## Base Lógica
+## MYTOS
 
 We implement and host Odoo Enterprise for companies of every size and industry.
 
